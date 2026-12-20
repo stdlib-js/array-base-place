@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-20)
+## Unreleased (2026-12-20)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17661](https://github.com/stdlib-js/stdlib/issues/17661)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`f82441e`](https://github.com/stdlib-js/stdlib/commit/f82441e58d099f5e3e8341731bd1dfe39f3472fa) - **fix:** correctly handle boolean arrays [(#17662)](https://github.com/stdlib-js/stdlib/pull/17662) _(by Madhav Sai)_
 -   [`81e87d4`](https://github.com/stdlib-js/stdlib/commit/81e87d4457c65ba7481c7ab3701d2ee97d50c052) - **bench:** refactor to use string interpolation in `array` [(#11413)](https://github.com/stdlib-js/stdlib/pull/11413) _(by Karan Anand)_
 
 </details>
@@ -24,9 +47,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Karan Anand
+-   Madhav Sai
 
 </section>
 
